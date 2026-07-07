@@ -1,6 +1,6 @@
 # Hi! :D
 
-My name is Stephanie, an enthusiast of AI agents. I have a couple in my bio, but what's really exciting is what I have in store. >:3
+My name is Stephanie and I'm an enthusiast of AI agents. I have a couple in my bio, but what's really exciting is what I have in store. >:3
 
 ## 🌱 I’m currently learning ...
 - brushing up on Golang
