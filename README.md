@@ -1,16 +1,16 @@
-## Hi! :D
+# Hi! :D
 
 My name is Stephanie, an enthusiast of AI agents. I have a couple in my bio, but what's really exciting is what I have in store. >:3
 
-# 🌱 I’m currently learning ...
+## 🌱 I’m currently learning ...
 - brushing up on Golang
 - working with ASR
 - agentic design
 
-# 🔭 I’m currently working on ...
+## 🔭 I’m currently working on ...
 - my GitHub README...
 
-# 📫 How to reach me: 
+## 📫 How to reach me: 
 - on LinkedIn at: https://www.linkedin.com/in/stephanie-x-xu/
 - or Discord at: @starnaphie
 <!--
